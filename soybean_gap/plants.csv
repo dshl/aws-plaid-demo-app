@@ -1,0 +1,52 @@
+name,city,state,lat,lon,capacity_bu_per_year,status,capacity_confidence,notes
+ADM Decatur,Decatur,IL,39.8403,-88.9548,180000000,operating,low,"Large flagship complex; capacity recalled-approx, verify against ADM/NOPA"
+ADM Des Moines,Des Moines,IA,41.5868,-93.6250,55000000,operating,low,capacity recalled-approx
+ADM Clinton,Clinton,IA,41.8447,-90.1887,60000000,operating,low,capacity recalled-approx
+ADM Cedar Rapids,Cedar Rapids,IA,41.9779,-91.6656,55000000,operating,low,"Distinct from Cargill Cedar Rapids; capacity recalled-approx"
+ADM Quincy,Quincy,IL,39.9356,-91.4099,45000000,operating,low,capacity recalled-approx
+ADM Galesburg,Galesburg,IL,40.9478,-90.3712,45000000,operating,low,capacity recalled-approx
+ADM Mankato,Mankato,MN,44.1636,-93.9994,45000000,operating,low,"Operator attribution (ADM vs others) uncertain; capacity recalled-approx"
+ADM Lincoln,Lincoln,NE,40.8136,-96.7026,30000000,operating,low,capacity recalled-approx
+ADM Spiritwood,Spiritwood,ND,46.9447,-98.5548,62000000,operating,low,"New complex started ~2023; ramp status and capacity uncertain"
+ADM Frankfort,Frankfort,IN,40.2797,-86.5108,40000000,operating,low,"Operator attribution uncertain; capacity recalled-approx"
+Bunge Council Bluffs,Council Bluffs,IA,41.2619,-95.8608,50000000,operating,low,capacity recalled-approx
+Bunge Cairo,Cairo,IL,37.0053,-89.1765,25000000,uncertain,low,"Operating status and capacity uncertain"
+Bunge Danville,Danville,IL,40.1245,-87.6300,45000000,operating,low,capacity recalled-approx
+Bunge Decatur AL,Decatur,AL,34.6059,-86.9833,45000000,operating,low,capacity recalled-approx
+Bunge Destrehan,Destrehan,LA,29.9633,-90.3565,40000000,operating,low,"Export-oriented crush; capacity recalled-approx"
+Bunge Morristown,Morristown,IN,39.6742,-85.6997,40000000,operating,low,capacity recalled-approx
+Cargill Cedar Rapids,Cedar Rapids,IA,41.9779,-91.6656,55000000,operating,low,"Distinct from ADM Cedar Rapids; capacity recalled-approx"
+Cargill Sioux City,Sioux City,IA,42.4999,-96.4003,45000000,operating,low,capacity recalled-approx
+Cargill Iowa Falls,Iowa Falls,IA,42.5225,-93.2521,40000000,operating,low,capacity recalled-approx
+Cargill Lafayette,Lafayette,IN,40.4167,-86.8753,40000000,operating,low,capacity recalled-approx
+Cargill Bloomington,Bloomington,IL,40.4842,-88.9937,30000000,uncertain,low,"Operating status uncertain; capacity recalled-approx"
+Cargill Gainesville,Gainesville,GA,34.2979,-83.8241,30000000,operating,low,"Poultry-feed region; capacity recalled-approx"
+Cargill Fayetteville,Fayetteville,NC,35.0527,-78.8784,30000000,operating,low,capacity recalled-approx
+Cargill Memphis,Memphis,TN,35.1495,-90.0490,35000000,operating,low,capacity recalled-approx
+AGP Eagle Grove,Eagle Grove,IA,42.6636,-93.9041,55000000,operating,low,"Opened ~2018; capacity recalled-approx"
+AGP Sergeant Bluff,Sergeant Bluff,IA,42.4025,-96.3592,50000000,operating,low,capacity recalled-approx
+AGP Emmetsburg,Emmetsburg,IA,43.1122,-94.6833,40000000,operating,low,capacity recalled-approx
+AGP Manning,Manning,IA,41.9089,-95.0653,30000000,operating,low,capacity recalled-approx
+AGP Dawson,Dawson,MN,44.9319,-96.0548,30000000,operating,low,capacity recalled-approx
+AGP Hastings,Hastings,NE,40.5861,-98.3889,30000000,operating,low,capacity recalled-approx
+AGP St Joseph,St Joseph,MO,39.7675,-94.8467,35000000,operating,low,capacity recalled-approx
+AGP Sheldon,Sheldon,IA,43.1810,-95.8560,30000000,operating,low,capacity recalled-approx
+AGP Mason City,Mason City,IA,43.1536,-93.2010,30000000,operating,low,capacity recalled-approx
+AGP David City,David City,NE,41.2519,-97.1298,55000000,operating,low,"New plant ramping ~2024; capacity uncertain"
+CHS Fairmont,Fairmont,MN,43.6519,-94.4611,40000000,operating,low,capacity recalled-approx
+Louis Dreyfus Claypool,Claypool,IN,41.1256,-85.8830,55000000,operating,low,capacity recalled-approx
+Perdue Salisbury,Salisbury,MD,38.3607,-75.5994,30000000,operating,low,capacity recalled-approx
+Perdue Chesapeake,Chesapeake,VA,36.7682,-76.2875,25000000,operating,low,capacity recalled-approx
+Owensboro Grain,Owensboro,KY,37.7742,-87.1133,30000000,operating,low,capacity recalled-approx
+Incobrasa Gilman,Gilman,IL,40.7681,-87.9926,25000000,operating,low,capacity recalled-approx
+Zeeland Farm Services,Zeeland,MI,42.8125,-86.0178,30000000,operating,low,capacity recalled-approx
+ZFS Ithaca,Ithaca,MI,43.2917,-84.6067,30000000,operating,low,"Newer facility; capacity uncertain"
+Shell Rock Soy Processing,Shell Rock,IA,42.7108,-92.5824,40000000,operating,low,"Startup ~2022-23; ramp status uncertain"
+Platinum Crush,Alta,IA,42.6733,-95.2938,45000000,operating,low,"Opened ~2024; capacity uncertain"
+Riceland Foods,Stuttgart,AR,34.5001,-91.5526,30000000,operating,low,capacity recalled-approx
+Bunge Emporia,Emporia,KS,38.4039,-96.1817,25000000,uncertain,low,"Operating status and operator uncertain"
+Delta Oil Mill,Jackson,MS,32.2988,-90.1848,20000000,uncertain,low,"Southern crush; identity/status uncertain, verify"
+Perdue Cofield,Cofield,NC,36.3568,-76.9808,25000000,operating,low,capacity recalled-approx
+ADM Kershaw,Kershaw,SC,34.5527,-80.5837,25000000,operating,low,capacity recalled-approx
+Green Bison Soy (ADM/Marathon),Casselton,ND,46.9008,-97.2115,42000000,uncertain,low,"JV plant started ~2024; operating status and capacity uncertain"
+Epitome Energy,Grand Forks,ND,47.9253,-97.0329,,under_construction,none,"Announced/under construction as of compile; NOT counted as operating capacity"
